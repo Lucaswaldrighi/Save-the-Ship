@@ -61,10 +61,10 @@ case SQR: // Opcode 52
 
 ## ✒️ Autores
 
-* **Lucas Waldrighi Lima** - 16885286
-* **Pedro Augusto Rocha Amaral** - 15579192
-* **Pedro Benedito Rondi** - 17097914
-* **João Marcelo Abreu dos Santos** - 16876021
+* **Lucas Waldrighi Lima** 
+* **Pedro Augusto Rocha Amaral** 
+* **Pedro Benedito Rondi** 
+* **João Marcelo Abreu dos Santos** 
 
 ---
 *Universidade de São Paulo (USP) - Instituto de Ciências Matemáticas e de Computação (ICMC)*
