@@ -58,6 +58,10 @@ case SQR: // Opcode 52
 
 ---
 
+## Screenshots
+
+---
+
 ## ✒️ Autores
 
 * **Lucas Waldrighi Lima** 
