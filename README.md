@@ -55,6 +55,10 @@ case SQR: // Opcode 52
     state = STATE_FETCH; // Retorna para busca, sem execução extra
     break;
 
+```
+
+---
+
 ## ✒️ Autores
 
 * **Lucas Waldrighi Lima** - 16885286
