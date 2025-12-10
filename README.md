@@ -1,93 +1,56 @@
-# Waldrighi-project
+# 🚀 SAVE THE SHIP
 
+## 📋 Descrição
+[cite_start]**Save The Ship** é um jogo de estratégia e lógica desenvolvido em Assembly para a arquitetura do Processador ICMC. O jogador assume o papel de um piloto em uma nave espacial colapsando, onde o oxigênio é um recurso escasso. [cite_start]O objetivo é corrigir falhas críticas nos sistemas vitais (Motor, Navegação e Reator) antes que o suprimento de ar acabe.
 
+[cite_start]Além do jogo, este projeto inclui uma **modificação na arquitetura do processador**, implementando uma nova instrução de hardware (`SQR`) no simulador para realizar cálculos de quadratura de forma nativa[cite: 1, 2].
 
-## Getting started
+## ⚙️ Funcionalidades
+* [cite_start]**Gestão de Recursos:** Sistema de oxigênio que decai com movimentação e erros de cálculo.
+* [cite_start]**Renderização Direta:** Manipulação da memória de vídeo para criar interfaces coloridas (Verde, Azul, Vermelho).
+* [cite_start]**Puzzles Matemáticos:** Desafios envolvendo aritmética modular, lógica booleana (AND) e exponenciação.
+* [cite_start]**Nova Instrução de CPU:** Implementação da instrução `SQR` (Square) no código C do simulador para otimizar cálculos matemáticos[cite: 1, 2].
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+## 🎮 Como Jogar
+* [cite_start]**Objetivo:** Consertar as 3 salas (Motor, Navegação e Reator) antes que o oxigênio chegue a 0.
+* **Controles:**
+    * [cite_start]`1`, `2`, `3`, `4`: Selecionar salas no Hub.
+    * [cite_start]`Teclado Numérico`: Digitar respostas dos puzzles.
+    * [cite_start]`Espaço`: Confirmar / Avançar textos.
+* **Regras:**
+    * [cite_start]Movimento: -1 Oxigênio.
+    * [cite_start]Erro na resposta: -3 Oxigênio.
+    * [cite_start]Sala "Enfermaria": Perda de tempo (evite!).
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## 💻 Como Executar
+1.  [cite_start]**Compile o Simulador:** Utilize um compilador GCC para compilar o arquivo `simple_simulator_template.c` incluído neste repositório[cite: 2].
+2.  **Carregue o Jogo:** Abra o executável do simulador e carregue o arquivo `SpaceGame2.asm`.
+3.  [cite_start]**Monte e Rode:** Clique em "Assemble" e depois em "Run".
 
-## Add your files
+## 🖥️ Processador
 
-* [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+O arquivo `simple_simulator_template.c` foi modificado para suportar a nova instrução **SQR (Opcode 52)**. [cite_start]Abaixo está a implementação lógica adicionada ao ciclo de *Decode* do simulador[cite: 1, 2]:
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/waldrighi-group/Waldrighi-project.git
-git branch -M main
-git push -uf origin main
-```
+```c
+/* Trecho adicionado ao simple_simulator_template.c */
 
-## Integrate with your tools
+case SQR: // Opcode 52
+    // Operação: Rx = Ry * Ry
 
-* [Set up project integrations](https://gitlab.com/waldrighi-group/Waldrighi-project/-/settings/integrations)
+    // 1. Configura as Entradas da ULA (Ambas recebem Ry)
+    selM3 = ry;        
+    selM4 = ry;        
 
-## Collaborate with your team
+    // 2. Configura a Operação como Multiplicação (MULT)
+    OP = MULT;
 
-* [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+    // 3. Guarda o Resultado em Rx
+    selM2 = sULA;      
+    LoadReg[rx] = 1;   
 
-## Test and Deploy
+    // 4. Atualiza as Flags
+    selM6 = sULA;
+    LoadFR = 1;
 
-Use the built-in continuous integration in GitLab.
-
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+    state = STATE_FETCH; // Retorna para busca, sem execução extra
+    break;
