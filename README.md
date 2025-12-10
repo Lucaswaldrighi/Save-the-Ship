@@ -59,6 +59,7 @@ case SQR: // Opcode 52
 ---
 
 ## Screenshots
+Aqui estão algumas imagens de nosso jogo.
 
 ---
 
