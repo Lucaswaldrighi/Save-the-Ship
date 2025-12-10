@@ -12,7 +12,7 @@ Além do jogo, este projeto inclui uma **modificação na arquitetura do process
 * **Nova Instrução de CPU:** Implementação da instrução `SQR` (Square) no código C do simulador para otimizar cálculos matemáticos[cite: 1, 2].
 
 ## 🎮 Como Jogar
-* **Objetivo:** Consertar as 3 salas (Motor, Navegação e Reator) antes que o oxigênio chegue a 0.
+* **Objetivo:** Consertar as salas antes que o oxigênio chegue a 0.
 * **Controles:**
     * `1`, `2`, `3`, `4`: Selecionar salas no Hub.
     * `Teclado Numérico`: Digitar respostas dos puzzles.
@@ -20,7 +20,6 @@ Além do jogo, este projeto inclui uma **modificação na arquitetura do process
 * **Regras:**
     * Movimento: -1 Oxigênio.
     * Erro na resposta: -3 Oxigênio.
-    * Sala "Enfermaria": Perda de tempo (evite!).
 
 ## 💻 Como Executar
 1.  **Compile o Simulador:** Utilize um compilador GCC para compilar o arquivo `simple_simulator_template.c` incluído neste repositório[cite: 2].
