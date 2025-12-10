@@ -3,13 +3,13 @@
 ## 📋 Descrição
 **Save The Ship** é um jogo de estratégia e lógica desenvolvido em Assembly para a arquitetura do Processador ICMC. O jogador assume o papel de um piloto em uma nave espacial colapsando, onde o oxigênio é um recurso escasso. O objetivo é corrigir falhas críticas nos sistemas vitais (Motor, Navegação e Reator) antes que o suprimento de ar acabe.
 
-Além do jogo, este projeto inclui uma **modificação na arquitetura do processador**, implementando uma nova instrução de hardware (`SQR`) no simulador para realizar cálculos de quadratura de forma nativa[cite: 1, 2].
+Além do jogo, este projeto inclui uma **modificação na arquitetura do processador**, implementando uma nova instrução de hardware (`SQR`) no simulador para realizar cálculos de quadratura de forma nativa.
 
 ## ⚙️ Funcionalidades
 * **Gestão de Recursos:** Sistema de oxigênio que decai com movimentação e erros de cálculo.
 * **Renderização Direta:** Manipulação da memória de vídeo para criar interfaces coloridas (Verde, Azul, Vermelho).
 * **Puzzles Matemáticos:** Desafios envolvendo aritmética modular, lógica booleana (AND) e exponenciação.
-* **Nova Instrução de CPU:** Implementação da instrução `SQR` (Square) no código C do simulador para otimizar cálculos matemáticos[cite: 1, 2].
+* **Nova Instrução de CPU:** Implementação da instrução `SQR` (Square) no código C do simulador para otimizar cálculos matemáticos.
 
 ## 🎮 Como Jogar
 * **Objetivo:** Consertar as salas antes que o oxigênio chegue a 0.
@@ -22,13 +22,13 @@ Além do jogo, este projeto inclui uma **modificação na arquitetura do process
     * Erro na resposta: -3 Oxigênio.
 
 ## 💻 Como Executar
-1.  **Compile o Simulador:** Utilize um compilador GCC para compilar o arquivo `simple_simulator_template.c` incluído neste repositório[cite: 2].
+1.  **Compile o Simulador:** Utilize um compilador GCC para compilar o arquivo `simple_simulator_template.c` incluído neste repositório.
 2.  **Carregue o Jogo:** Abra o executável do simulador e carregue o arquivo `SpaceGame2.asm`.
 3.  **Monte e Rode:** Clique em "Assemble" e depois em "Run".
 
 ## 🖥️ Processador
 
-O arquivo `simple_simulator_template.c` foi modificado para suportar a nova instrução **SQR (Opcode 52)**. Abaixo está a implementação lógica adicionada ao ciclo de *Decode* do simulador[cite: 1, 2]:
+O arquivo `simple_simulator_template.c` foi modificado para suportar a nova instrução **SQR (Opcode 52)**. Abaixo está a implementação lógica adicionada ao ciclo de *Decode* do simulador:
 
 ```c
 /* Trecho adicionado ao simple_simulator_template.c */
