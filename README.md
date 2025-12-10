@@ -59,7 +59,7 @@ case SQR: // Opcode 52
 ---
 
 ## Screenshots
-Aqui estão algumas imagens de nosso jogo.
+Aqui estão algumas imagens de nosso jogo:
 | Menu Inicial | Salas |  tela de vitoria |
 |:---:|:---:|:---:|
 | **![Tela de Início do Jogo](tela_inicial.jpg)** | **![Visualização das Salas de Desafio](tela_salas.jpg)** | **![Visualização da Tela de Vitória](tela_de_vitoria.jpg)** |
