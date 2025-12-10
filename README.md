@@ -54,3 +54,13 @@ case SQR: // Opcode 52
 
     state = STATE_FETCH; // Retorna para busca, sem execução extra
     break;
+
+## ✒️ Autores
+
+* **Lucas Waldrighi Lima** - 16885286
+* **Pedro Augusto Rocha Amaral** - 15579192
+* **Pedro Benedito Rondi** - 17097914
+* **João Marcelo Abreu dos Santos** - 16876021
+
+---
+*Universidade de São Paulo (USP) - Instituto de Ciências Matemáticas e de Computação (ICMC)*
