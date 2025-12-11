@@ -26,6 +26,8 @@ Além do jogo, este projeto inclui uma **modificação na arquitetura do process
 2.  **Carregue o Jogo:** Abra o executável do simulador e carregue o arquivo `SpaceGame2.asm`.
 3.  **Monte e Rode:** Clique em "Assemble" e depois em "Run".
 
+**[CLIQUE AQUI PARA ACESSAR O CÓDIGO DO JOGO (SpaceGame2.asm)](SpaceGame2.asm)**
+
 ## 🖥️ Processador
 
 O arquivo `simple_simulator_template.c` foi modificado para suportar a nova instrução **SQR (Opcode 52)**. Abaixo está a implementação lógica adicionada ao ciclo de *Decode* do simulador:
