@@ -58,10 +58,9 @@ case SQR: // Opcode 52
 
 ```
 **[CLIQUE AQUI PARA ACESSAR BINÁRIO DO PROCESSADOR (cpuram_binario.mif)](cpuram_binario.mif)**
-
 **[CLIQUE AQUI PARA ACESSAR O PROCESSADOR (simple_simulator_template)](simple_simulator_template)**
-
 **[CLIQUE AQUI PARA ACESSAR O CPU (TesteCPU_assembly.asm)](TesteCPU_assembly.asm)**
+
 ---
 
 ## Screenshots
