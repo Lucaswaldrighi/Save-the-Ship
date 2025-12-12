@@ -57,17 +57,20 @@ case SQR: // Opcode 52
     break;
 
 ```
-[CLIQUE AQUI PARA ACESSAR BINÁRIO DO PROCESSADOR (cpuram_binario.mif)](cpuram_binario.mif)<br>
 [CLIQUE AQUI PARA ACESSAR O CÓDIGO DO PROCESSADOR (simple_simulator_template.c)](simple_simulator_template.c)<br>
+[CLIQUE AQUI PARA ACESSAR BINÁRIO DO PROCESSADOR (cpuram_binario.mif)](cpuram_binario.mif)<br>
 [CLIQUE AQUI PARA ACESSAR O CPU (TesteCPU_assembly.asm)](TesteCPU_assembly.asm)
 
 ---
 
-## Screenshots
+## 🎥 Demonstração do Projeto
 Aqui estão algumas imagens de nosso jogo:
 | Menu Inicial | Salas |  tela de vitoria |
 |:---:|:---:|:---:|
 | **![Tela de Início do Jogo](tela_inicial.jpg)** | **![Visualização das Salas de Desafio](tela_salas.jpg)** | **![Visualização da Tela de Vitória](tela_de_vitoria.jpg)** |
+
+E aqui está um video do nosso projeto explicado 
+
 
 
 ---
