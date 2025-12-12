@@ -1,9 +1,9 @@
 # 🚀 SAVE THE SHIP
 
 ## 📋 Descrição
-**Save The Ship** é um jogo de estratégia e lógica desenvolvido em Assembly para a arquitetura do Processador ICMC. O jogador assume o papel de um piloto em uma nave espacial colapsando, onde o oxigênio é um recurso escasso. O objetivo é corrigir falhas críticas nos sistemas vitais (Motor, Navegação e Reator) antes que o suprimento de ar acabe.
+**Save The Ship** é um jogo de estratégia e lógica desenvolvido em Assembly para a arquitetura do Processador ICMC. O jogador assume o papel de um piloto em uma nave espacial colapsando, onde o oxigênio é um recurso escasso. O objetivo é corrigir falhas críticas nos sistemas antes que o suprimento de ar acabe.
 
-Além do jogo, este projeto inclui uma **modificação na arquitetura do processador**, implementando uma nova instrução de hardware (`SQR`) no simulador para realizar cálculos de quadratura de forma nativa.
+Além do jogo, este projeto inclui uma **modificação na arquitetura do processador**, implementando uma nova instrução de hardware (`SQR`) no simulador, com essa sendo uma função de calcular quadrados.
 
 ## ⚙️ Funcionalidades
 * **Gestão de Recursos:** Sistema de oxigênio que decai com movimentação e erros de cálculo.
