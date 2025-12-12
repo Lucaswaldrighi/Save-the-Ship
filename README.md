@@ -6,7 +6,7 @@
 Além do jogo, este projeto inclui uma **modificação na arquitetura do processador**, implementando uma nova instrução de hardware (`SQR`) no simulador, com essa sendo uma função de calcular quadrados.
 
 ## ⚙️ Funcionalidades
-* **Gestão de Recursos:** Sistema de oxigênio que decai com movimentação e erros de cálculo.
+* **Gestão de Recursos:** Sistema de oxigênio que decai com movimentação e ao errar enquanto resolve os problemas de cada sala.
 * **Renderização Direta:** Manipulação da memória de vídeo para criar interfaces coloridas (Verde, Azul, Vermelho).
 * **Puzzles Matemáticos:** Desafios envolvendo aritmética modular, lógica booleana (AND) e exponenciação.
 * **Nova Instrução de CPU:** Implementação da instrução `SQR` (Square) no código C do simulador para otimizar cálculos matemáticos.
