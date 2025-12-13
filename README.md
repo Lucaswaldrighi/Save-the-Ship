@@ -62,7 +62,7 @@ Aqui esta o código do processador:
 
 Este arquivo é o **Memory Initialization File (MIF)**, que atua como a memória principal (RAM) do nosso Processador ICMC. Ele contém o **código de máquina** (binário) do jogo e de todas as strings, carregado na memória antes da execução. O simulador C lê este arquivo para configurar o estado inicial da memória.<br>
 Aqui esta o arquivo que contém o binário:<br>
-[CLIQUE AQUI PARA ACESSAR BINÁRIO DO PROCESSADOR (cpuram_binario.mif)](cpuram_binario.mif)<br>
+[CLIQUE AQUI PARA ACESSAR CÓDIGO EM BINÁRIO (cpuram_binario.mif)](cpuram_binario.mif)<br>
 
 Este arquivo contém o código de teste utilizado para verificar a funcionalidade da CPU. Sua função principal é:
 
