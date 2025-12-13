@@ -58,18 +58,18 @@ case SQR: // Opcode 52
 
 ```
 Aqui esta o código do processador:
-[CLIQUE AQUI PARA ACESSAR O CÓDIGO DO PROCESSADOR (simple_simulator_template.c)](simple_simulator_template.c)<br>
+*[CLIQUE AQUI PARA ACESSAR O CÓDIGO DO PROCESSADOR (simple_simulator_template.c)](simple_simulator_template.c)<br>*
 
 Este arquivo é o **Memory Initialization File (MIF)**, que atua como a memória principal (RAM) do nosso Processador ICMC. Ele contém o **código de máquina** (binário) do jogo e de todas as strings, carregado na memória antes da execução. O simulador C lê este arquivo para configurar o estado inicial da memória.
-Aqui esta o arquivo que contém o binário:
-[CLIQUE AQUI PARA ACESSAR BINÁRIO DO PROCESSADOR (cpuram_binario.mif)](cpuram_binario.mif)<br>
+*Aqui esta o arquivo que contém o binário:*
+*[CLIQUE AQUI PARA ACESSAR BINÁRIO DO PROCESSADOR (cpuram_binario.mif)](cpuram_binario.mif)<br>*
 
 Este arquivo contém o código de teste utilizado para verificar a funcionalidade da CPU. Sua função principal é:
 
 * **Validação da Instrução SQR:** Ele inclui instruções para testar se a nova instrução `sqr Rx, Ry` foi implementada corretamente no simulador C, garantindo que o processador calcule a potência quadrada conforme esperado.
 * **Teste de Comandos Básicos:** Garante que comandos essenciais (como `loadn` e `outchar`) estejam operacionais no ambiente customizado.
-Aqui está o arquivo para testar a cpu:
-[CLIQUE AQUI PARA ACESSAR O CPU (TesteCPU_assembly.asm)](TesteCPU_assembly.asm)
+*Aqui está o arquivo para testar a cpu:*
+*[CLIQUE AQUI PARA ACESSAR O CPU (TesteCPU_assembly.asm)](TesteCPU_assembly.asm)*
 
 ---
 
