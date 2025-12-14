@@ -68,7 +68,7 @@ Este arquivo contém o código de teste utilizado para verificar a funcionalidad
 
 * **Validação da Instrução SQR:** Ele inclui instruções para testar se a nova instrução `sqr Rx, Ry` foi implementada corretamente no simulador C, garantindo que o processador calcule a potência quadrada conforme esperado.
 * **Teste de Comandos Básicos:** Garante que comandos essenciais (como `loadn` e `outchar`) estejam operacionais no ambiente customizado.<br>
-Aqui está o arquivo para testar a cpu:<br>
+Aqui está o arquivo:<br>
 [CLIQUE AQUI PARA ACESSAR O CPU (TesteCPU_assembly.asm)](TesteCPU_assembly.asm)
 
 ---
@@ -79,7 +79,7 @@ Aqui estão algumas imagens de nosso jogo:
 |:---:|:---:|:---:|
 | **![Tela de Início do Jogo](tela_inicial.jpg)** | **![Visualização das Salas de Desafio](tela_salas.jpg)** | **![Visualização da Tela de Vitória](tela_de_vitoria.jpg)** |
 
-E aqui está um video do nosso jogo explicado:
+Aqui está um video do nosso jogo explicado:
 https://youtu.be/hSAXmcv8NX8?si=5JY9mwwBgooCViuL
 
 E aqui o vídeo do processador explicado:
