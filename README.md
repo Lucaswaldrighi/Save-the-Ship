@@ -60,7 +60,7 @@ case SQR: // Opcode 52
 Aqui esta o código do processador:
 [CLIQUE AQUI PARA ACESSAR O CÓDIGO DO PROCESSADOR (simple_simulator_template.c)](simple_simulator_template.c)<br>
 
-Este arquivo é o **Memory Initialization File (MIF)**, que atua como a memória principal (RAM) do nosso Processador ICMC. Ele contém o **código de máquina** (binário) do jogo e de todas as strings, carregado na memória antes da execução. O simulador C lê este arquivo para configurar o estado inicial da memória.<br>
+Este arquivo atua como a memória principal (RAM) do nosso Processador ICMC. Ele contém o **código de máquina** (binário) do jogo e de todas as strings, carregado na memória antes da execução. O simulador C lê este arquivo para configurar o estado inicial da memória.<br>
 Aqui esta o arquivo que contém o binário:<br>
 [CLIQUE AQUI PARA ACESSAR CÓDIGO EM BINÁRIO (cpuram_binario.mif)](cpuram_binario.mif)<br>
 
@@ -79,7 +79,11 @@ Aqui estão algumas imagens de nosso jogo:
 |:---:|:---:|:---:|
 | **![Tela de Início do Jogo](tela_inicial.jpg)** | **![Visualização das Salas de Desafio](tela_salas.jpg)** | **![Visualização da Tela de Vitória](tela_de_vitoria.jpg)** |
 
-E aqui está um video do nosso projeto explicado:
+E aqui está um video do nosso jogo explicado:
+https://youtu.be/hSAXmcv8NX8?si=5JY9mwwBgooCViuL
+
+E aqui o vídeo do processador explicado:
+https://youtu.be/tmlkJEpXubA?si=Ihn8pF2mBsAZwx0R 
 
 
 
